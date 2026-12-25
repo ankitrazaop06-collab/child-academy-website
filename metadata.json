@@ -1,0 +1,6 @@
+{
+  "name": "CHILD ACADEMY",
+  "description": "Complete responsive school management portal with Admin, Teacher, Parent, and Student dashboards powered by Firebase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
